@@ -23,4 +23,3 @@ def main():
                 print(f'{temp}\t\t{returned_celsius:.2f}')
         
 main()
- 
